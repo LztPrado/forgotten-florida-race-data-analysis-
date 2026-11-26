@@ -42,7 +42,7 @@ Entre os principais indicadores e visualizações estão:
 
 ![Dashboard Forbidden Florida](dashboard/dashboard-preview.png)
 
-**Acesse o dashboard interativo:** [(https://datastudio.google.com/reporting/c8ba8837-d1cc-41c2-b3ec-926399d89bb0)]
+**Acesse o dashboard interativo:** [Clique aqui para visualizar](https://datastudio.google.com/reporting/c8ba8837-d1cc-41c2-b3ec-926399d89bb0)
 
 ## Estrutura do Repositório
 
