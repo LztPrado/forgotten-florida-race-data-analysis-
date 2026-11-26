@@ -1,8 +1,8 @@
-# Forbidden Florida | Análise de Dados de Corrida
+# Forgotten Florida | Análise de Dados de Corrida
 
 ## Sobre o Projeto
 
-Este projeto consiste na análise de dados dos participantes da corrida de 50 milhas Forbidden Florida, envolvendo etapas de organização, limpeza, tratamento, armazenamento e visualização de dados.
+Este projeto consiste na análise de dados dos participantes da corrida de 50 milhas Forgotten Florida, envolvendo etapas de organização, limpeza, tratamento, armazenamento e visualização de dados.
 
 Desenvolvido como um projeto de estudo e aprendizado, teve como inspiração um vídeo internacional que apresentava um processo semelhante de análise de dados.
 
@@ -40,14 +40,14 @@ Entre os principais indicadores e visualizações estão:
 
 ### Prévia do Dashboard
 
-![Dashboard Forbidden Florida](dashboard/dashboard-preview.png)
+![Dashboard Forgotten Florida](dashboard/dashboard-preview.png)
 
 **Acesse o dashboard interativo:** [Clique aqui para visualizar](https://datastudio.google.com/reporting/c8ba8837-d1cc-41c2-b3ec-926399d89bb0)
 
 ## Estrutura do Repositório
 
 ```text
-forbidden-florida-data-analysis/
+Forgotten-florida-data-analysis/
 │
 ├── data/
 │   ├── raw/
@@ -79,5 +79,5 @@ Durante o desenvolvimento do projeto, foram explorados conceitos e práticas rel
 
 ---
 
-**Projeto:** Forbidden Florida – Análise de Dados  
+**Projeto:** Forgotten Florida – Análise de Dados  
 **Categoria:** Data Analytics / Business Intelligence
