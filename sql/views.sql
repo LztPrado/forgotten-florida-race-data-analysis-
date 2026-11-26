@@ -9,4 +9,4 @@ SELECT
     Age,
     Gender,
     latlong
-FROM Estudos.dbo.[forgotten_florid];
+FROM Estudos.dbo.[forgotten_florida];
