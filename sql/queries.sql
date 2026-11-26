@@ -10,7 +10,7 @@ FROM Estudos.dbo.[forgotten_florida];
 SELECT 
     Gender,
     AVG(Total_Minutes) AS avg_time
-FROM Estudos.dbo.[forgotten_florid]
+FROM Estudos.dbo.[forgotten_florida]
 GROUP BY Gender;
 
 
@@ -20,7 +20,7 @@ SELECT
     Gender,
     MIN(Age) AS youngest,
     MAX(Age) AS oldest
-FROM Estudos.dbo.[forgotten_florid]
+FROM Estudos.dbo.[forgotten_florida]
 GROUP BY Gender;
 
 
@@ -36,7 +36,7 @@ WITH age_buckets AS (
             WHEN Age < 60 THEN '50-59'
             ELSE '60+'
         END AS age_group
-    FROM Estudos.dbo.[forgotten_florid]
+    FROM Estudos.dbo.[forgotten_florida]
 )
 
 SELECT 
@@ -57,7 +57,7 @@ WITH gender_rank AS (
         FullName,
         Gender,
         Total_Minutes
-    FROM Estudos.dbo.[forgotten_florid]
+    FROM Estudos.dbo.[forgotten_florida]
 )
 
 SELECT *
